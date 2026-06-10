@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- The gallery container holding multiple images -->
+    <div class="gallery">
+        <img src="images/nature-1.jpg" alt="Nature" class="gallery-item">
+        <img src="images/city-1.jpg" alt="City" class="gallery-item">
+         <img src="images/ocean-1.jpg" alt="ocean" class="gallery-item">
+    </div>
+    <div id="lightbox" class="lightbox">
+    <span id="close">&times;</span>
+    <img id="lightbox-img" src=""alt="">
+     <button id="prev">prev</button>
+     <button id="next">next</button>
+    </div>
+    <script src="script.js"></script>
+<div class="filters">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('city')">City</button>
+</div>
+
+<div class="gallery">
+    <img src="images/nature-1.jpg" data-cat="nature" class="gallery-item">
+    <img src="images/city-1.jpg" data-cat="city" class="gallery-item">
+</div>
+
+</body>
+</html>
+
